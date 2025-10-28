@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langgraph
+langchain-openai
+faiss-cpu
+yfinance
+python-dotenv
+pandas
+plotly
+tiktoken
+pytest
